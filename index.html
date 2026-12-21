@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>FUDU Wrapped</title>
+    <link rel="stylesheet" href="styles.css?v=5" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <aside class="rail">
+      <button class="brand" id="brand" type="button">
+        FUDU
+        <span>Wrapped</span>
+      </button>
+      <p class="rail-note">Three seasons. Pick a tape.</p>
+      <nav class="rail-list" id="rail" aria-label="Teams"></nav>
+      <p class="keys">
+        Space pauses<br />
+        Arrows move, and stay paused<br />
+        R opens the receipt
+      </p>
+    </aside>
+    <main id="main">
+      <div class="bars" id="bars" aria-hidden="true"></div>
+      <div class="stage" id="stage"></div>
+      <div class="chrome" id="chrome">
+        <span id="pos"></span>
+        <button type="button" id="pause">Pause</button>
+        <button type="button" id="receipt-btn">Receipt</button>
+      </div>
+      <aside id="receipt" hidden>
+        <p class="rk">Receipt</p>
+        <p id="receipt-body"></p>
+      </aside>
+      <button class="zone zone-prev" id="zone-prev" type="button" aria-label="Previous slide"></button>
+      <button class="zone zone-next" id="zone-next" type="button" aria-label="Next slide"></button>
+    </main>
+    <script src="tapes.js?v=3"></script>
+    <script src="sprite.js?v=3"></script>
+    <script src="app.js?v=3"></script>
+  </body>
+</html>

@@ -92,6 +92,19 @@ button, a { -webkit-tap-highlight-color: transparent; }
   letter-spacing: 0.01em;
 }
 
+.board-link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 12px;
+  min-height: 36px;
+  padding: 0 10px;
+  border: 1px solid #3a342c;
+  color: var(--bone);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+
 .rail-list {
   margin-top: 18px;
   overflow: auto;
@@ -818,6 +831,11 @@ main {
 
   .brand span { display: inline; }
   .keys, .rail-note { display: none; }
+
+  .board-link {
+    margin-top: 8px;
+    min-height: 32px;
+  }
 
   .rail-list {
     flex: none;
